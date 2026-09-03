@@ -11,4 +11,5 @@ add_mim_plugin(mem
         phase/hoist_slots.cpp
         phase/scalarize.cpp
         phase/seo.cpp
+        phase/mem_linearity.cpp
 )
